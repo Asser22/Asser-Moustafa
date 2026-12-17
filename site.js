@@ -4,3 +4,6 @@ function revealPaper() {
 }
 revealPaper();
 window.addEventListener("hashchange", revealPaper);
+document.querySelector(".skip").addEventListener("click", () => {
+  document.querySelector("main").focus();
+});
