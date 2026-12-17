@@ -6,20 +6,22 @@ Computer science PhD candidate at the University of Colorado Colorado Springs. I
 
 ## Explore the projects
 
-| Workplace search assistant | Maextro S800 showroom |
+| Ask Your Team’s Chat | Automate Your Influencer Marketing Agency |
 | --- | --- |
-| [![Sample employee question](assets/project-previews/search.webp)](https://asser22.github.io/Asser-Moustafa/projects/workplace.html) | [![Maextro S800 exterior](assets/project-previews/car.webp)](https://maextro-s800-megatrustcompany.asserjobsearch.workers.dev/) |
-| Change the employee’s team and ask a question. The example shows which records support the answer. [Try the sample](https://asser22.github.io/Asser-Moustafa/projects/workplace.html) · [Source code](https://github.com/Asser22/taskedin-ai-assistant) | Choose a finish, inspect the car, and explore the import estimate. [Open the showroom](https://maextro-s800-megatrustcompany.asserjobsearch.workers.dev/) · [Source code](https://github.com/Asser22/maextro-s800-megatrust) |
+| [![Paper speech bubbles emerging from a file of team records](assets/project-previews/search.webp)](https://github.com/Asser22/taskedin-ai-assistant) | [![A studio megaphone, film clapper and campaign paperwork](assets/project-previews/campaign.webp)](https://github.com/Asser22/ima-backups/tree/main/scripts) |
+| Employees can ask “What did we agree with the client?” in English or Egyptian Arabic. The chatbot searches the tasks and conversations they can access and cites the records behind its answer. | For agencies that match YouTube creators with brands. The pipeline finds sponsor mentions in video transcripts, tracks outreach and replies, and prepares deal memos and invoices. |
+| [Source code](https://github.com/Asser22/taskedin-ai-assistant) | [Source code](https://github.com/Asser22/ima-backups/tree/main/scripts) |
 
-| Mohanad price catalog | Sponsorship research workflow |
+| Configure a Maextro S800 | Shop Mohanad Household Supplies |
 | --- | --- |
-| [![Mohanad catalog logo and Arabic price list heading](assets/project-previews/shop.webp)](https://asser22.github.io/MohanadForPaper-Plastic/) | [![Transcript, sponsor mention, and deal memo](assets/project-previews/campaign.webp)](https://asser22.github.io/Asser-Moustafa/projects/sponsorship.html) |
-| Compare retail and wholesale prices in Arabic and prepare a WhatsApp order. [Browse the catalog](https://asser22.github.io/MohanadForPaper-Plastic/) · [Source code](https://github.com/Asser22/MohanadForPaper-Plastic) | Follow a fictional video sponsorship from the transcript to a creator record and deal memo. [Explore the walkthrough](https://asser22.github.io/Asser-Moustafa/projects/sponsorship.html) |
+| [![The Maextro S800 sedan in the showroom](assets/maextro.webp)](https://maextro-s800-megatrustcompany.asserjobsearch.workers.dev/) | [![Paper towels, cups, napkins, a shopping bag and a soap dispenser](assets/project-previews/shop.webp)](https://asser22.github.io/MohanadForPaper-Plastic/) |
+| Car buyers in Alexandria can compare S800 variants, try exterior and cabin finishes, and see an estimated import cost in Egyptian pounds before requesting a quote. | Households and retailers in Alexandria can compare prices for diapers, tissues, paper cups, bags and cleaning products. They choose quantities from the Arabic catalog and send one order on WhatsApp. |
+| [Open showroom](https://maextro-s800-megatrustcompany.asserjobsearch.workers.dev/) · [Source code](https://github.com/Asser22/maextro-s800-megatrust) | [Browse catalog](https://asser22.github.io/MohanadForPaper-Plastic/) · [Source code](https://github.com/Asser22/MohanadForPaper-Plastic) |
 
 ## Local preview
 
-Run `python3 -m http.server 8000` in this directory and open `http://localhost:8000`. The portfolio uses static HTML, CSS, and JavaScript. The interactive examples run in the browser with fictional records.
+Run `python3 -m http.server 8000` in this directory and open `http://localhost:8000`. The portfolio uses static HTML, CSS, and JavaScript.
 
 ## Editing and publishing
 
-Edit the homepage in `index.html`, project examples in `projects/`, and citation records in `citations/`. After committing on `main`, run `git push --atomic origin main main:gh-pages`. GitHub Pages publishes the root of `gh-pages`.
+Edit the homepage in `index.html`, and citation records in `citations/`. After committing on `main`, run `git push --atomic origin main main:gh-pages`. GitHub Pages publishes the root of `gh-pages`.
