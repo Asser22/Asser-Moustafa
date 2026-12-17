@@ -4,14 +4,14 @@
   <head>
     <meta charset="utf-8" />
     <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <title>Asser Moustafa — AI research &amp; engineering</title>
+    <title>Asser Moustafa · AI research &amp; engineering</title>
     <meta
       content="Asser Moustafa is a computer science PhD candidate at UCCS researching reasoning in language models. Explore his publications, engineering work, and interactive optimization study."
       name="description"
     />
     <meta content="#f5f3eb" name="theme-color" />
     <meta
-      content="Asser Moustafa — Research &amp; Engineering"
+      content="Asser Moustafa · Research &amp; Engineering"
       property="og:title"
     />
     <meta
@@ -38,23 +38,14 @@
   <body id="top">
     <button class="skip" type="button">Skip to content</button>
     <header class="mast wrap">
-      <a
-        aria-label="Asser Moustafa, home"
-        class="brand"
-        href="#top"
-        rel="noopener noreferrer"
-        target="_blank"
+      <a aria-label="Asser Moustafa, home" class="brand" href="#top"
         ><img alt="" height="38" src="assets/mark.svg" width="38" /><span
           >Asser Moustafa</span
         ></a
       >
       <nav aria-label="Main navigation">
-        <a href="#projects" rel="noopener noreferrer" target="_blank"
-          >Projects</a
-        ><a href="#research" rel="noopener noreferrer" target="_blank">Papers</a
-        ><a href="#experience" rel="noopener noreferrer" target="_blank"
-          >Experience</a
-        ><a href="#contact" rel="noopener noreferrer" target="_blank">Contact</a
+        <a href="#projects">Projects</a><a href="#research">Papers</a
+        ><a href="#experience">Experience</a><a href="#contact">Contact</a
         ><a
           class="play-tab"
           href="https://room-resume2.vercel.app/"
@@ -78,14 +69,8 @@
             I study how language models reason and build AI tools that help
             people find answers in their own data.
           </p>
-
           <div class="hero-links">
-            <a
-              class="button"
-              href="#projects"
-              rel="noopener noreferrer"
-              target="_blank"
-              >View projects ↗</a
+            <a class="button" href="#projects">View projects ↓</a
             ><a
               class="under"
               href="assets/Asser-Moustafa-Resume.pdf"
@@ -95,7 +80,6 @@
             >
           </div>
         </div>
-
         <figure class="portrait-plate">
           <img
             alt="Asser Moustafa"
@@ -119,100 +103,147 @@
               <h2 class="display">Selected projects</h2>
             </div>
           </div>
-          <div class="project-spread">
-            <article class="feature-project">
-              <div class="project-copy">
-                <p class="eyebrow">Applied AI · Research prototype</p>
-                <h3>Team Knowledge AI Assistant</h3>
-                <p>
-                  Ask a question in Egyptian Arabic or English. The assistant
-                  searches the tasks and conversations you have permission to
-                  see, then cites the records behind its answer.
-                </p>
-                <p class="project-tech">
-                  Hybrid retrieval · SQL · Local inference
-                </p>
-                <a
-                  class="under"
-                  href="https://github.com/Asser22/team-knowledge-assistant"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  >Explore the code ↗</a
-                >
-              </div>
-              <div
-                aria-label="The assistant routes questions to permission-scoped search or SQL."
-                class="route-map"
-              >
-                <span class="map-input">Employee question</span
-                ><span class="map-router">Intent router</span>
-                <div class="map-branches">
-                  <span>Find a record</span><span>Count tasks</span>
+          <div class="case-grid">
+            <article class="case-card">
+              <div class="project-art art-search">
+                <div class="sample-note">
+                  <small>QUESTION</small><b>What did the team decide?</b
+                  ><span>Answer with a source ↗</span>
                 </div>
-                <small>Permission checks on both paths</small>
+              </div>
+              <div class="case-body">
+                <p class="eyebrow">Language models</p>
+                <h3>Workplace search assistant</h3>
+                <p>
+                  Ask what the team agreed, or how many tasks are still open.
+                  The assistant answers in English or Egyptian Arabic and points
+                  to records the employee can read.
+                </p>
+                <p class="build-note">
+                  I combined text search for conversations with SQL for counting
+                  tasks.
+                </p>
+                <div class="case-actions">
+                  <a
+                    class="button"
+                    href="projects/workplace.html"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >Try a sample question ↗</a
+                  ><a
+                    class="code-link"
+                    href="https://github.com/Asser22/team-knowledge-assistant"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >Source code ↗</a
+                  >
+                </div>
               </div>
             </article>
-            <article class="product-project">
-              <div class="car-image">
+            <article class="case-card">
+              <div class="project-art art-car">
                 <img
-                  alt="Maextro S800 sedan from the sales configurator"
-                  height="250"
-                  loading="lazy"
+                  alt="Front view of the Maextro S800 sedan"
                   src="assets/maextro.webp"
-                  width="500"
                 />
               </div>
-              <div class="project-copy">
-                <p class="eyebrow">Product engineering · Flutter</p>
-                <h3>Maextro S800</h3>
+              <div class="case-body">
+                <p class="eyebrow">Mobile and web</p>
+                <h3>Maextro S800 showroom</h3>
                 <p>
-                  A vehicle showroom and configurator for buyers in Alexandria.
-                  One Flutter codebase serves web, iOS, Android, and macOS.
+                  A buyer in Alexandria can choose a car finish, see it in a
+                  photograph, and explore an import estimate in Egyptian pounds.
                 </p>
-                <a
-                  class="under"
-                  href="https://github.com/Asser22/maextro-s800-megatrust"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  >View the project ↗</a
-                >
+                <p class="build-note">
+                  I built the configurator in Flutter so the same choices drive
+                  the photos and the quote.
+                </p>
+                <div class="case-actions">
+                  <a
+                    class="button"
+                    href="https://maextro-s800-megatrustcompany.asserjobsearch.workers.dev/"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >Configure the car ↗</a
+                  ><a
+                    class="code-link"
+                    href="https://github.com/Asser22/maextro-s800-megatrust"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >Source code ↗</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="case-card">
+              <div class="project-art art-shop">
+                <img
+                  alt="Mohanad paper and plastics shop logo"
+                  src="assets/mohanad.webp"
+                />
+                <div dir="rtl" lang="ar">
+                  قائمة الأصناف والأسعار<small>قطاعي   /   جملة</small>
+                </div>
+              </div>
+              <div class="case-body">
+                <p class="eyebrow">Commerce</p>
+                <h3>Mohanad price catalog</h3>
+                <p>
+                  Shoppers can search an Arabic catalog, switch between retail
+                  and wholesale prices, and build a list to send the shop on
+                  WhatsApp.
+                </p>
+                <p class="build-note">
+                  The catalog keeps product selection and quantities together so
+                  a customer can send one order.
+                </p>
+                <div class="case-actions">
+                  <a
+                    class="button"
+                    href="https://asser22.github.io/MohanadForPaper-Plastic/"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >Browse the catalog ↗</a
+                  ><a
+                    class="code-link"
+                    href="https://github.com/Asser22/MohanadForPaper-Plastic"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >Source code ↗</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="case-card">
+              <div class="project-art art-campaign">
+                <div class="memo">
+                  <small>CAMPAIGN WORKSHEET</small><b>Video transcript</b
+                  ><span>↓   Sponsor mention</span><span>↓   Deal memo</span>
+                </div>
+              </div>
+              <div class="case-body">
+                <p class="eyebrow">Data engineering</p>
+                <h3>Sponsorship research workflow</h3>
+                <p>
+                  A campaign manager can trace a sponsor back to the video where
+                  it was mentioned, then use that record to prepare a deal memo.
+                </p>
+                <p class="build-note">
+                  I connected transcript analysis, creator records and document
+                  templates in a Python pipeline.
+                </p>
+                <div class="case-actions">
+                  <a
+                    class="button"
+                    href="projects/sponsorship.html"
+                    rel="noopener noreferrer"
+                    target="_blank"
+                    >Walk through an example ↗</a
+                  >
+                </div>
               </div>
             </article>
           </div>
-          <article class="workflow-project">
-            <div>
-              <p class="eyebrow">Data engineering · Python</p>
-              <h3>Influencer marketing automation</h3>
-            </div>
-            <div>
-              <p>
-                A pipeline that finds sponsorship mentions in video transcripts,
-                tracks creator and brand records, and generates campaign
-                documents.
-              </p>
-              <details class="workflow-detail">
-                <summary>
-                  How the pipeline works <span aria-hidden="true">+</span>
-                </summary>
-                <ol>
-                  <li>
-                    <strong>Discovery.</strong> Scheduled jobs collect channel
-                    and video metadata. A local language model extracts sponsor
-                    mentions from transcripts.
-                  </li>
-                  <li>
-                    <strong>Operations.</strong> Brand and creator records feed
-                    document templates for deal memos, deliverables, and
-                    invoices.
-                  </li>
-                  <li>
-                    <strong>Recovery.</strong> The backup job exports dated CSV
-                    snapshots. Monitoring reports failed jobs through Telegram.
-                  </li>
-                </ol>
-              </details>
-            </div>
-          </article>
         </div>
       </section>
       <section class="research" id="research">
@@ -435,7 +466,7 @@
         </article>
         <div class="roles">
           <article>
-            <span class="year">Aug 2025 — present</span>
+            <span class="year">Aug 2025 to present</span>
             <div>
               <h3>Computer Science Teaching Assistant</h3>
               <span class="org">University of Colorado Colorado Springs</span>
@@ -447,7 +478,7 @@
             </div>
           </article>
           <article>
-            <span class="year">May 2024 — Jan 2025</span>
+            <span class="year">May 2024 to Jan 2025</span>
             <div>
               <h3>Financial Engineering Researcher</h3>
               <span class="org">North Central College</span>
@@ -456,17 +487,11 @@
                 across more than 10,000 earnings events. Vectorizing the
                 analysis cut model runtime by 40%.
               </p>
-              <a
-                class="under related"
-                href="#earnings"
-                rel="noopener noreferrer"
-                target="_blank"
-                >Related IEEE paper ↗</a
-              >
+              <a class="under related" href="#earnings">Related IEEE paper ↓</a>
             </div>
           </article>
           <article>
-            <span class="year">Feb 2022 — Dec 2023</span>
+            <span class="year">Feb 2022 to Dec 2023</span>
             <div>
               <h3>Computer Science Preceptor</h3>
               <span class="org">North Central College</span>
@@ -638,9 +663,7 @@
                 rel="noopener noreferrer"
                 target="_blank"
                 >Résumé ↗</a
-              ><a href="#top" rel="noopener noreferrer" target="_blank"
-                >Back to top ↑</a
-              >
+              ><a href="#top">Back to top ↑</a>
             </div>
           </div>
         </div>
