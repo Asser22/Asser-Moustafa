@@ -8,9 +8,9 @@ Computer science PhD candidate at the University of Colorado Colorado Springs. I
 
 | Ask Your Team’s Chat | Automate Your Influencer Marketing Agency |
 | --- | --- |
-| [![Paper speech bubbles emerging from a file of team records](assets/project-previews/search.webp)](https://github.com/Asser22/taskedin-ai-assistant) | [![A studio megaphone, film clapper and campaign paperwork](assets/project-previews/campaign.webp)](https://github.com/Asser22/ima-backups/tree/main/scripts) |
-| Employees can ask “What did we agree with the client?” in English or Egyptian Arabic. The chatbot searches the tasks and conversations they can access and cites the records behind its answer. | For agencies that match YouTube creators with brands. The pipeline finds sponsor mentions in video transcripts, tracks outreach and replies, and prepares deal memos and invoices. |
-| [Source code](https://github.com/Asser22/taskedin-ai-assistant) | [Source code](https://github.com/Asser22/ima-backups/tree/main/scripts) |
+| [![Paper speech bubbles emerging from a file of team records](assets/project-previews/search.webp)](https://github.com/Asser22/team-knowledge-assistant) | [![A studio megaphone, film clapper and campaign paperwork](assets/project-previews/campaign.webp)](https://github.com/Asser22/influencer-marketing-agency) |
+| Employees can ask “What did we agree with the client?” in English or Egyptian Arabic. The chatbot searches the tasks and conversations they can access and cites the records behind its answer. | Campaign managers can turn a CSV of creator partnerships into a deadline schedule and campaign briefs. The public toolkit runs locally with Python and includes a fictional campaign to try. |
+| [Source code](https://github.com/Asser22/team-knowledge-assistant) | [Source code](https://github.com/Asser22/influencer-marketing-agency) |
 
 | Configure a Maextro S800 | Shop Mohanad Household Supplies |
 | --- | --- |
