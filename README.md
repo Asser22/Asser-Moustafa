@@ -1,8 +1,8 @@
 # Asser Moustafa
 
-Computer science PhD candidate at the University of Colorado Colorado Springs. I study how language models reason and build software for search, commerce, and data analysis.
+Computer science PhD student at the University of Colorado Colorado Springs. I study how LLM agents reason and behave, and build methods that make them more reliable.
 
-[Visit the portfolio](https://asser22.github.io/Asser-Moustafa/) · [Read the papers](https://asser22.github.io/Asser-Moustafa/#research) · [Play the 3D room](https://room-resume2.vercel.app/)
+[Visit the portfolio](https://asser22.github.io/Asser-Moustafa/) · [Read the papers](https://asser22.github.io/Asser-Moustafa/#research) · [Play the 3D room](https://the-spatial-resume.vercel.app/)
 
 ## Explore the projects
 

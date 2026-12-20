@@ -1,652 +1,289 @@
 <!doctype html>
-
 <html lang="en">
   <head>
     <meta charset="utf-8" />
-    <meta content="width=device-width,initial-scale=1" name="viewport" />
-    <title>Asser Moustafa · AI research &amp; engineering</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Asser Moustafa · PhD Researcher, LLM Agents</title>
     <meta
-      content="Asser Moustafa is a computer science PhD candidate at UCCS researching reasoning in language models. Explore his publications, engineering work, and interactive optimization study."
       name="description"
+      content="Asser Moustafa is a computer science PhD student at UCCS studying how LLM agents reason and behave. Publications, news, experience and projects."
     />
-    <meta content="#f5f3eb" name="theme-color" />
-    <meta
-      content="Asser Moustafa · Research &amp; Engineering"
-      property="og:title"
-    />
-    <meta
-      content="Language models, learning systems, and the engineering that makes them work."
-      property="og:description"
-    />
-    <meta content="website" property="og:type" />
-    <meta
-      content="https://asser22.github.io/Asser-Moustafa/assets/social.png"
-      property="og:image"
-    />
-    <link href="assets/mark.svg" rel="icon" />
-    <link
-      as="font"
-      crossorigin=""
-      href="assets/fonts/display.ttf"
-      rel="preload"
-      type="font/ttf"
-    />
-    <link href="style.css" rel="stylesheet" />
-    <script defer="" src="landscape.js"></script>
-    <script defer="" src="site.js"></script>
+    <meta name="theme-color" content="#f7f5ed" />
+    <meta property="og:title" content="Asser Moustafa · PhD Researcher, LLM Agents" />
+    <meta property="og:description" content="I study how LLM agents reason and behave, and build methods that make them more reliable." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://asser22.github.io/Asser-Moustafa/" />
+    <meta property="og:image" content="https://asser22.github.io/Asser-Moustafa/assets/social.png" />
+    <link rel="canonical" href="https://asser22.github.io/Asser-Moustafa/" />
+    <link rel="icon" href="assets/mark.svg" />
+    <link rel="preload" href="assets/fonts/display.ttf" as="font" type="font/ttf" crossorigin />
+    <link rel="stylesheet" href="style.css" />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Asser Moustafa",
+        "jobTitle": "PhD Student in Computer Science",
+        "affiliation": { "@type": "CollegeOrUniversity", "name": "University of Colorado Colorado Springs" },
+        "url": "https://asser22.github.io/Asser-Moustafa/",
+        "sameAs": [
+          "https://github.com/Asser22",
+          "https://www.linkedin.com/in/asser-moustafa/",
+          "https://scholar.google.com/citations?user=xyzSadIAAAAJ",
+          "https://orcid.org/0009-0008-9696-7764"
+        ]
+      }
+    </script>
+    <script defer src="landscape.js"></script>
+    <script defer src="site.js"></script>
   </head>
-  <body id="top">
-    <button class="skip" type="button">Skip to content</button>
-    <header class="mast wrap">
-      <a aria-label="Asser Moustafa, home" class="brand" href="#top"
-        ><img alt="" height="38" src="assets/mark.svg" width="38" /><span
-          >Asser Moustafa</span
-        ></a
-      >
-      <nav aria-label="Main navigation">
-        <a href="#projects">Projects</a><a href="#research">Papers</a
-        ><a href="#experience">Experience</a><a href="#contact">Contact</a
-        ><a
-          class="play-tab"
-          href="https://room-resume2.vercel.app/"
-          rel="noopener noreferrer"
-          target="_blank"
-          ><span aria-hidden="true" class="gamepad">✥</span> Games · 3D Room
-          <span aria-hidden="true">↗</span></a
-        >
-      </nav>
+  <body>
+    <a class="skip" href="#main">Skip to content</a>
+
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="#about">Asser Moustafa</a>
+        <nav aria-label="Sections">
+          <a href="#about">About</a>
+          <a href="#news">News</a>
+          <a href="#publications">Publications</a>
+          <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
+          <a href="#room">The Room</a>
+          <a href="assets/Asser-Moustafa-Resume.pdf" target="_blank" rel="noopener noreferrer">CV ↗</a>
+        </nav>
+      </div>
     </header>
-    <main id="main" tabindex="-1">
-      <section aria-labelledby="name" class="hero wrap">
-        <div class="intro">
-          <p class="eyebrow location">
-            <span class="signal"></span> Computer Science PhD Candidate · UCCS
-          </p>
-          <h1 id="name">
-            Asser<br /><em>Moustafa</em><span class="stop">.</span>
-          </h1>
+
+    <div class="layout">
+      <aside class="profile" aria-label="Profile">
+        <img class="photo" src="assets/profile.webp" width="640" height="640" alt="Asser Moustafa" />
+        <h1>Asser Moustafa</h1>
+        <p class="title">PhD Student, Computer Science</p>
+        <p class="affil">
+          <a href="https://linc-lab-uccs.github.io/" target="_blank" rel="noopener noreferrer">LINC Lab</a>,
+          University of Colorado Colorado Springs
+        </p>
+        <p class="loc">Colorado Springs, CO</p>
+        <ul class="links">
+          <li><a href="mailto:amoustaf@uccs.edu">Email</a></li>
+          <li><a href="https://scholar.google.com/citations?user=xyzSadIAAAAJ" target="_blank" rel="noopener noreferrer">Google Scholar</a></li>
+          <li><a href="https://orcid.org/0009-0008-9696-7764" target="_blank" rel="noopener noreferrer">ORCID</a></li>
+          <li><a href="https://github.com/Asser22" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+          <li><a href="https://www.linkedin.com/in/asser-moustafa/" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+          <li><a href="assets/Asser-Moustafa-Resume.pdf" target="_blank" rel="noopener noreferrer">CV (PDF)</a></li>
+        </ul>
+        <p class="interests">
+          <span class="label">Interests</span>
+          LLM agents · reasoning · chain-of-thought · multi-agent systems · reinforcement learning · NLP
+        </p>
+      </aside>
+
+      <main id="main" tabindex="-1">
+        <section id="about">
+          <h2>About</h2>
           <p class="lede">
-            I study how language models reason and build AI tools that help
-            people find answers in their own data.
+            I study how LLM agents reason and behave, including their reasoning, personas and failure modes, and I
+            build methods that make them more reliable.
           </p>
-          <div class="hero-links">
-            <a class="button" href="#projects">View projects ↓</a
-            ><a
-              class="under"
-              href="assets/Asser-Moustafa-Resume.pdf"
-              rel="noopener noreferrer"
-              target="_blank"
-              >One-page résumé ↗</a
-            >
-          </div>
-        </div>
-        <figure class="portrait-plate">
-          <img
-            alt="Asser Moustafa"
-            height="1280"
-            src="assets/headshot.webp"
-            width="976"
-          />
-          <figcaption>
-            <span>University of Colorado Colorado Springs</span
-            ><span>AI &amp; NLP</span>
-          </figcaption>
-        </figure>
-      </section>
-      <section class="portfolio" id="projects">
-        <div class="wrap">
-          <div class="section-top">
-            <div>
-              <p class="eyebrow">
-                <i class="square"></i> Engineering portfolio
-              </p>
-              <h2 class="display">Selected projects</h2>
-            </div>
-          </div>
-          <div class="case-grid">
-            <article class="case-card">
-              <img
-                class="case-cover"
-                src="assets/project-previews/search.webp"
-                alt="Paper speech bubbles emerging from a file of team records"
-                loading="lazy"
-                width="850"
-                height="567"
-              />
-              <div class="case-body">
-                <p class="eyebrow">Conversational AI</p>
-                <h3>Ask Your Team’s Chat</h3>
-                <p>
-                  Employees can ask “What did we agree with the client?” in
-                  English or Egyptian Arabic. The chatbot searches the tasks and
-                  conversations they can access and cites the records behind its
-                  answer.
-                </p>
-                <div class="case-actions">
-                  <a
-                    class="button"
-                    href="https://github.com/Asser22/team-knowledge-assistant"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >View source code ↗</a
-                  >
-                </div>
-              </div>
-            </article>
-            <article class="case-card">
-              <img
-                class="case-cover"
-                src="assets/project-previews/campaign.webp"
-                alt="A studio megaphone, film clapper and campaign paperwork"
-                loading="lazy"
-                width="850"
-                height="567"
-              />
-              <div class="case-body">
-                <p class="eyebrow">Agency automation</p>
-                <h3>Automate Your Influencer Marketing Agency</h3>
-                <p>
-                  Campaign managers can turn a CSV of creator partnerships into a deadline schedule and campaign briefs. The public toolkit runs locally with Python and includes a fictional campaign to try.
-                </p>
-                <div class="case-actions">
-                  <a
-                    class="button"
-                    href="https://github.com/Asser22/influencer-marketing-agency"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >View source code ↗</a
-                  >
-                </div>
-              </div>
-            </article>
-            <article class="case-card">
-              <img
-                class="case-cover"
-                src="assets/maextro.webp"
-                alt="The Maextro S800 sedan in the showroom"
-                loading="lazy"
-                width="850"
-                height="567"
-              />
-              <div class="case-body">
-                <p class="eyebrow">Vehicle configurator</p>
-                <h3>Configure a Maextro S800</h3>
-                <p>
-                  Car buyers in Alexandria can compare S800 variants, try
-                  exterior and cabin finishes, and see an estimated import cost
-                  in Egyptian pounds before requesting a quote.
-                </p>
-                <div class="case-actions">
-                  <a
-                    class="button"
-                    href="https://maextro-s800-megatrustcompany.asserjobsearch.workers.dev/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Open showroom ↗</a
-                  >
-                  <a
-                    class="code-link"
-                    href="https://github.com/Asser22/maextro-s800-megatrust"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Source code ↗</a
-                  >
-                </div>
-              </div>
-            </article>
-            <article class="case-card">
-              <img
-                class="case-cover"
-                src="assets/project-previews/shop.webp"
-                alt="Paper towels, cups, napkins, a shopping bag and a soap dispenser"
-                loading="lazy"
-                width="850"
-                height="567"
-              />
-              <div class="case-body">
-                <p class="eyebrow">Retail and wholesale</p>
-                <h3>Shop Mohanad Household Supplies</h3>
-                <p>
-                  Households and retailers in Alexandria can compare prices for
-                  diapers, tissues, paper cups, bags and cleaning products. They
-                  choose quantities from the Arabic catalog and send one order
-                  on WhatsApp.
-                </p>
-                <div class="case-actions">
-                  <a
-                    class="button"
-                    href="https://asser22.github.io/MohanadForPaper-Plastic/"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Browse catalog ↗</a
-                  >
-                  <a
-                    class="code-link"
-                    href="https://github.com/Asser22/MohanadForPaper-Plastic"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >Source code ↗</a
-                  >
-                </div>
-              </div>
-            </article>
-          </div>
-        </div>
-      </section>
-      <section class="research" id="research">
-        <div class="wrap">
-          <div class="section-top">
-            <div>
-              <p class="eyebrow"><i class="square"></i> Research library</p>
-              <h2 class="display">Publications<span class="sup">04</span></h2>
-            </div>
-            <a
-              class="under"
-              href="https://scholar.google.com/citations?hl=en&amp;user=xyzSadIAAAAJ"
-              rel="noopener noreferrer"
-              target="_blank"
-              >Google Scholar ↗</a
-            >
-          </div>
-          <div class="papers">
-            <details class="paper" id="viperq">
-              <summary>
-                <span class="year">2026</span
-                ><span class="paper-heading"
-                  ><span class="eyebrow">arXiv <b> / </b> Preprint</span
-                  ><span class="paper-title"
-                    >ViperQ: Order Flow Pattern Recognition via Auction Market
-                    Theory for Reinforcement Learning Trading</span
-                  ></span
-                ><span aria-hidden="true" class="expand"></span>
-              </summary>
-              <div class="paper-body">
-                <p class="authors">
-                  <strong>Asser Moustafa</strong>, Rares-Mihail Neagu, Jugal
-                  Kalita
-                </p>
-                <p>
-                  We encoded auction-market signals in a 20-dimensional state
-                  vector and trained two reinforcement learning agents on tick
-                  data. We tested their policies on a held-out year of TSLA and
-                  NVDA trades.
-                </p>
-                <div class="actions">
-                  <a
-                    class="under"
-                    href="https://arxiv.org/abs/2609.13825"
-                    rel="noopener noreferrer"
-                    target="_blank"
-                    >Read preprint ↗</a
-                  ><a
-                    class="under"
-                    href="citations/viperq.html"
-                    rel="noopener noreferrer"
-                    target="_blank"
-                    >BibTeX ↗</a
-                  >
-                </div>
-              </div>
-            </details>
-            <details class="paper" id="agentic">
-              <summary>
-                <span class="year">2026</span
-                ><span class="paper-heading"
-                  ><span class="eyebrow"
-                    >Neurocomputing <b> / </b> Journal article</span
-                  ><span class="paper-title"
-                    >Agentic AI systems: A systematic survey of multi-agent
-                    architectures, cognitive foundations, interaction,
-                    explainability, security, and performance evaluation</span
-                  ></span
-                ><span aria-hidden="true" class="expand"></span>
-              </summary>
-              <div class="paper-body">
-                <p class="authors">
-                  Smita Khapre, Melkamu Abay Mersha, Zainab Olalekan, Hassan
-                  Shakil, Samer Iskander, <strong>Asser Moustafa</strong>, Jugal
-                  Kalita
-                </p>
-                <p>
-                  How do you compare agents that plan, use tools, or work in
-                  teams? Our survey organizes the literature across six
-                  dimensions, connecting decisions about architecture and memory
-                  to questions of trust and evaluation.
-                </p>
-                <div class="actions">
-                  <a
-                    class="under"
-                    href="https://doi.org/10.1016/j.neucom.2026.134049"
-                    rel="noopener noreferrer"
-                    target="_blank"
-                    >Read paper ↗</a
-                  ><a
-                    class="under"
-                    href="citations/agentic.html"
-                    rel="noopener noreferrer"
-                    target="_blank"
-                    >BibTeX ↗</a
-                  >
-                </div>
-              </div>
-            </details>
-            <details class="paper" id="earnings">
-              <summary>
-                <span class="year">2025</span
-                ><span class="paper-heading"
-                  ><span class="eyebrow"
-                    >IEEE CCWC <b> / </b> Conference paper</span
-                  ><span class="paper-title"
-                    >Multifractal Predictive Modeling of Post-Earnings
-                    Announcement Drift</span
-                  ></span
-                ><span aria-hidden="true" class="expand"></span>
-              </summary>
-              <div class="paper-body">
-                <p class="authors">
-                  Nnamdi Nwanze, Rares-Mihail Neagu,
-                  <strong>Asser Nasser Moustafa</strong>
-                </p>
-                <p>
-                  We investigated whether a multifractal model of asset returns
-                  could capture the price movement that follows an earnings
-                  surprise, with particular attention to options markets.
-                </p>
-                <div class="actions">
-                  <a
-                    class="under"
-                    href="https://doi.org/10.1109/CCWC62904.2025.10903883"
-                    rel="noopener noreferrer"
-                    target="_blank"
-                    >Read paper ↗</a
-                  ><a
-                    class="under"
-                    href="citations/earnings.html"
-                    rel="noopener noreferrer"
-                    target="_blank"
-                    >BibTeX ↗</a
-                  >
-                </div>
-              </div>
-            </details>
-            <details class="paper" id="network">
-              <summary>
-                <span class="year">2024</span
-                ><span class="paper-heading"
-                  ><span class="eyebrow"
-                    >ISIITA <b> / </b> Conference paper</span
-                  ><span class="paper-title"
-                    >A Study on Performance Analysis of RNN Architecture Using
-                    Unbalanced Network Dataset</span
-                  ></span
-                ><span aria-hidden="true" class="expand"></span>
-              </summary>
-              <div class="paper-body">
-                <p class="authors">
-                  Donghwoon Kwon, <strong>Asser Nasser Moustafa</strong>,
-                  Jeong-Tak Ryu
-                </p>
-                <p>
-                  We compared recurrent neural networks for anomaly detection on
-                  imbalanced network traffic. The study examines how model
-                  architecture and hyperparameter tuning affect the detection of
-                  rare events.
-                </p>
-                <div class="actions">
-                  <a
-                    class="under"
-                    href="https://isiita.org/main/wp-content/uploads/2024/02/ISIITA_2024_Proceeding_Book.pdf#page=14"
-                    rel="noopener noreferrer"
-                    target="_blank"
-                    >Read proceedings ↗</a
-                  ><a
-                    class="under"
-                    href="citations/network.html"
-                    rel="noopener noreferrer"
-                    target="_blank"
-                    >BibTeX ↗</a
-                  >
-                </div>
-              </div>
-            </details>
-          </div>
-        </div>
-      </section>
-      <section class="work wrap" id="experience">
-        <div class="section-top">
-          <div>
-            <p class="eyebrow">
-              <i class="square"></i> Engineering &amp; teaching
-            </p>
-            <h2 class="display">Experience</h2>
-          </div>
-        </div>
-        <article class="collins">
-          <img
-            alt="Asser outside Collins Aerospace during his engineering internship"
-            height="1024"
-            loading="lazy"
-            src="assets/collins-hq.webp"
-            width="768"
-          />
-          <div>
-            <p class="eyebrow">Collins Aerospace · Summer 2023</p>
-            <h3>Four minutes to <em>three seconds.</em></h3>
-            <p>
-              During my software engineering internship, I built a reporting
-              tool for a department of over 100 engineers. Fetching Jira and
-              Confluence data asynchronously cut the wait for a stand-up report
-              from four minutes to three seconds.
-            </p>
-            <span class="stack"
-              >JavaScript / REST APIs / Jira / Confluence</span
-            >
-          </div>
-        </article>
-        <div class="roles">
-          <article>
-            <span class="year">Aug 2025 to present</span>
-            <div>
-              <h3>Computer Science Teaching Assistant</h3>
-              <span class="org">University of Colorado Colorado Springs</span>
-              <p>
-                I teach data structures in Java and Unix systems to 80+
-                students, lead recitations, and write JUnit tests for lab
-                assignments.
-              </p>
-            </div>
-          </article>
-          <article>
-            <span class="year">May 2024 to Jan 2025</span>
-            <div>
-              <h3>Financial Engineering Researcher</h3>
-              <span class="org">North Central College</span>
-              <p>
-                I built Python and Bash pipelines for 80 GB+ of S&amp;P 500 data
-                across more than 10,000 earnings events. Vectorizing the
-                analysis cut model runtime by 40%.
-              </p>
-              <a class="under related" href="#earnings">Related IEEE paper ↓</a>
-            </div>
-          </article>
-          <article>
-            <span class="year">Feb 2022 to Dec 2023</span>
-            <div>
-              <h3>Computer Science Preceptor</h3>
-              <span class="org">North Central College</span>
-              <p>
-                I mentored more than 60 undergraduates in C++, discrete
-                mathematics, and algorithms.
-              </p>
-            </div>
-          </article>
-        </div>
-      </section>
-      <section class="play-section" id="play">
-        <div class="wrap">
-          <div class="section-top">
-            <div>
-              <p class="eyebrow"><i class="square"></i> Interactive work</p>
-              <h2 class="display">Games &amp; experiments</h2>
-            </div>
-          </div>
-          <div class="play-grid">
-            <article class="game-feature">
-              <img
-                alt="Inside The Room, with two monitors and clues around the desk"
-                height="491"
-                loading="lazy"
-                src="assets/room-game.webp"
-                width="780"
-              />
-              <div>
-                <p class="eyebrow">Playable in your browser</p>
-                <h3>The Room</h3>
-                <p>
-                  A report takes four minutes to load. Search my 3D workspace
-                  for the ticket, diagnose the slowdown, and write the
-                  postmortem to get out.
-                </p>
-                <a
-                  class="play-tab"
-                  href="https://room-resume2.vercel.app/"
-                  rel="noopener noreferrer"
-                  target="_blank"
-                  >▶   Play the 3D room ↗</a
-                >
-              </div>
-            </article>
-            <figure aria-labelledby="plot-title" class="experiment">
-              <div class="figure-head">
-                <span class="eyebrow">Interactive ML demo</span>
-              </div>
-              <div class="canvas-wrap">
-                <img
-                  alt="A green wireframe loss surface with a descending orange path."
-                  class="plot-fallback"
-                  src="assets/landscape.png"
-                /><canvas
-                  aria-label="A three-dimensional loss surface with an orange gradient descent trajectory"
-                  hidden=""
-                  id="landscape"
-                  role="img"
-                ></canvas>
-              </div>
-              <figcaption>
-                <div class="figure-title">
-                  <div>
-                    <span class="eyebrow">Optimization study</span>
-                    <h2 id="plot-title">Gradient descent</h2>
-                  </div>
-                  <button class="replay" hidden="" id="run" type="button">
-                    <span aria-hidden="true">↻</span> Run descent
-                  </button>
-                </div>
-                <div class="lab-controls" hidden="">
-                  <label for="start">Start x</label
-                  ><input
-                    id="start"
-                    max="1.8"
-                    min="-1.8"
-                    step=".05"
-                    type="range"
-                    value="-1.4"
-                  /><output for="start" id="start-value">−1.40</output>
-                </div>
-                <output aria-live="polite" class="sr" id="plot-status"></output>
-                <p class="plot-help">
-                  Move the starting point, then run the optimizer to see where
-                  the slope takes it.
-                </p>
-              </figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
-      <section class="about" id="about">
-        <div class="wrap about-grid">
-          <figure>
-            <img
-              alt="Asser Moustafa seated in a café"
-              height="960"
-              loading="lazy"
-              src="assets/asser.webp"
-              width="720"
-            />
-          </figure>
-          <div class="about-copy">
-            <p class="eyebrow"><i class="square"></i> About me</p>
-            <h2 class="display">
-              Between research<br />and <em>engineering.</em>
-            </h2>
-            <p>
-              My path into machine learning ran through financial data pipelines
-              and aerospace software. Today I’m a computer science PhD candidate
-              at the University of Colorado Colorado Springs, focused on
-              generative AI and natural language processing.
-            </p>
-            <dl>
-              <dt>Education</dt>
-              <dd>
-                PhD in Computer Science, in progress · UCCS<br />BS in Computer
-                Science, Mathematics minor · North Central College
-              </dd>
-              <dt>Tools I work with</dt>
-              <dd>
-                Python, PyTorch, TensorFlow, Transformers, pandas, scikit-learn,
-                Optuna, C++, Java, SQL, Bash, and Linux.
-              </dd>
-            </dl>
-            <div class="actions">
-              <a
-                class="under"
-                href="https://github.com/Asser22"
-                rel="noopener noreferrer"
-                target="_blank"
-                >Browse my code ↗</a
-              >
-            </div>
-          </div>
-        </div>
-      </section>
-      <footer id="contact">
-        <div class="wrap">
-          <p class="eyebrow"><i class="square"></i> Contact</p>
-          <h2 class="display">Get in <em>touch.</em></h2>
           <p>
-            For research engineering roles, applied ML teams, and
-            collaborations.
+            I am a PhD student in Computer Science at the University of Colorado Colorado Springs, advised by
+            <a href="https://scholar.google.com/citations?user=dXITneMAAAAJ" target="_blank" rel="noopener noreferrer">Jugal Kalita</a>
+            in the LINC Lab. My current work asks when a small language model can internalize chain-of-thought
+            instead of writing it out, and what it loses when it does. I also co-authored a systematic survey of
+            agentic AI systems, and I am first author of ViperQ, a reinforcement learning agent whose state is built
+            from Auction Market Theory.
           </p>
-          <a
-            class="email"
-            href="mailto:amoustaf@uccs.edu"
-            rel="noopener noreferrer"
-            target="_blank"
-            >amoustaf@uccs.edu ↗</a
-          >
-          <div class="footer-row">
-            <span>Asser Moustafa · Colorado Springs, CO</span>
+          <p>
+            Before the PhD I worked on deep learning for network anomaly detection and on financial time series at
+            North Central College, where I earned a B.S. in Computer Science with a minor in Mathematics. As a
+            software engineering intern at Collins Aerospace (RTX), I cut a department-wide report from four minutes
+            to three seconds.
+          </p>
+          <p class="seeking">I am looking for research internships in LLM agents, reasoning and alignment for 2027 and 2028.</p>
+        </section>
+
+        <section id="news">
+          <h2>News</h2>
+          <ul class="news">
+            <li><time>Sep 2026</time><span><a href="https://arxiv.org/abs/2609.13825" target="_blank" rel="noopener noreferrer">ViperQ</a> is on arXiv: reinforcement learning trading from Auction Market Theory features. First author.</span></li>
+            <li><time>2026</time><span>Our survey of agentic AI systems is published in <a href="https://doi.org/10.1016/j.neucom.2026.134049" target="_blank" rel="noopener noreferrer">Neurocomputing</a>.</span></li>
+            <li><time>Aug 2025</time><span>Started teaching as a graduate TA for Data Structures (CS 1450) and Unix Programming (CS 2080) at UCCS.</span></li>
+            <li><time>2025</time><span>Started my PhD in Computer Science at UCCS, in the LINC Lab with Jugal Kalita.</span></li>
+            <li><time>2025</time><span>Paper on multifractal modeling of post-earnings drift at <a href="https://doi.org/10.1109/CCWC62904.2025.10903883" target="_blank" rel="noopener noreferrer">IEEE CCWC 2025</a>.</span></li>
+            <li><time>Jan 2024</time><span>Presented our RNN study on imbalanced network traffic at ISIITA 2024.</span></li>
+            <li><time>Summer 2023</time><span>Software engineering intern at Collins Aerospace (RTX), Melbourne, FL.</span></li>
+          </ul>
+        </section>
+
+        <section id="publications">
+          <h2>Publications</h2>
+          <ol class="pubs">
+            <li>
+              <span class="venue">arXiv 2026</span>
+              <div>
+                <p class="ptitle">ViperQ: Order Flow Pattern Recognition via Auction Market Theory for Reinforcement Learning Trading</p>
+                <p class="authors"><b>Asser Moustafa</b>, Rares-Mihail Neagu, Jugal Kalita</p>
+                <p class="where">arXiv preprint arXiv:2609.13825</p>
+                <p class="btns">
+                  <a href="https://arxiv.org/abs/2609.13825" target="_blank" rel="noopener noreferrer">arXiv</a>
+                  <a href="https://arxiv.org/pdf/2609.13825" target="_blank" rel="noopener noreferrer">PDF</a>
+                  <a href="citations/viperq.html" target="_blank" rel="noopener noreferrer">BibTeX</a>
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="venue">Neurocomputing 2026</span>
+              <div>
+                <p class="ptitle">Agentic AI Systems: A Systematic Survey of Multi-Agent Architectures, Cognitive Foundations, Interaction, Explainability, Security, and Performance Evaluation</p>
+                <p class="authors">Smita Khapre, Melkamu Abay Mersha, Zainab Olalekan, Hassan Shakil, Samer Iskander, <b>Asser Moustafa</b>, Jugal Kalita</p>
+                <p class="where">Neurocomputing, vol. 696, 134049</p>
+                <p class="btns">
+                  <a href="https://doi.org/10.1016/j.neucom.2026.134049" target="_blank" rel="noopener noreferrer">Paper</a>
+                  <a href="citations/agentic.html" target="_blank" rel="noopener noreferrer">BibTeX</a>
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="venue">IEEE CCWC 2025</span>
+              <div>
+                <p class="ptitle">Multifractal Predictive Modeling of Post-Earnings Announcement Drift</p>
+                <p class="authors">Nnamdi Nwanze, Rares-Mihail Neagu, <b>Asser Nasser Moustafa</b></p>
+                <p class="where">2025 IEEE 15th Annual Computing and Communication Workshop and Conference (CCWC), pp. 281-285</p>
+                <p class="btns">
+                  <a href="https://doi.org/10.1109/CCWC62904.2025.10903883" target="_blank" rel="noopener noreferrer">Paper</a>
+                  <a href="citations/earnings.html" target="_blank" rel="noopener noreferrer">BibTeX</a>
+                </p>
+              </div>
+            </li>
+            <li>
+              <span class="venue">ISIITA 2024</span>
+              <div>
+                <p class="ptitle">A Study on Performance Analysis of RNN Architecture Using Unbalanced Network Dataset</p>
+                <p class="authors">Donghwoon Kwon, <b>Asser Nasser Moustafa</b>, Jeong-Tak Ryu</p>
+                <p class="where">International Symposium on Innovation in Information Technology and Application</p>
+                <p class="btns">
+                  <a href="https://isiita.org/main/wp-content/uploads/2024/02/ISIITA_2024_Proceeding_Book.pdf#page=14" target="_blank" rel="noopener noreferrer">Proceedings</a>
+                  <a href="citations/network.html" target="_blank" rel="noopener noreferrer">BibTeX</a>
+                </p>
+              </div>
+            </li>
+          </ol>
+        </section>
+
+        <section id="experience">
+          <h2>Experience</h2>
+          <ul class="exp">
+            <li>
+              <div class="exp-head"><b>Graduate Teaching Assistant</b> · University of Colorado Colorado Springs<time>Aug 2025 to now</time></div>
+              <p>Data Structures in Java (CS 1450, 80+ students) and Unix Programming (CS 2080): recitations, office hours, grading and JUnit tests for labs.</p>
+            </li>
+            <li>
+              <div class="exp-head"><b>Software and Financial Engineering Researcher</b> · North Central College<time>May 2024 to Jan 2025</time></div>
+              <p>Python and Bash pipelines over 80 GB+ of S&amp;P 500 data and 10,000+ earnings events. Vectorizing the analysis cut runtime by 40%.</p>
+            </li>
+            <li>
+              <div class="exp-head"><b>AI and Cybersecurity Research</b> · North Central College<time>Sep 2023 to Jan 2024</time></div>
+              <p>RNN, LSTM and GRU models for anomaly detection on the imbalanced HIKARI-2021 dataset, tuned with Optuna.</p>
+            </li>
+            <li>
+              <div class="exp-head"><b>Software Engineering Intern</b> · Collins Aerospace (RTX)<time>Summer 2023</time></div>
+              <p>Built a Jira and Confluence reporting tool for a department of 100+ engineers under DO-178C. Asynchronous loading cut report time from 4 minutes to 3 seconds.</p>
+            </li>
+            <li>
+              <div class="exp-head"><b>Computer Science Preceptor</b> · North Central College<time>Feb 2022 to Dec 2023</time></div>
+              <p>Supported programming, discrete structures, data structures and machine learning courses, and tutored 60+ students.</p>
+            </li>
+          </ul>
+          <p class="edu"><b>Education.</b> Ph.D. Computer Science, UCCS (in progress) · B.S. Computer Science, minor in Mathematics, North Central College (2025)</p>
+        </section>
+
+        <section id="projects">
+          <h2>Projects</h2>
+          <div class="cards">
+            <article class="card">
+              <img src="assets/project-previews/search.webp" alt="" loading="lazy" />
+              <div>
+                <h3>Team Knowledge Assistant</h3>
+                <p>Ask “what did we agree with the client?” in English or Egyptian Arabic. Retrieval over team chats and tasks with cited answers, permission-scoped search and SQL-based counting.</p>
+                <p class="btns"><a href="https://github.com/Asser22/team-knowledge-assistant" target="_blank" rel="noopener noreferrer">Code</a></p>
+              </div>
+            </article>
+            <article class="card">
+              <img src="assets/project-previews/campaign.webp" alt="" loading="lazy" />
+              <div>
+                <h3>Influencer Marketing Agency toolkit</h3>
+                <p>Turns a spreadsheet of creator partnerships into a deadline schedule and campaign briefs. Runs locally with Python and ships with a fictional campaign to try.</p>
+                <p class="btns"><a href="https://github.com/Asser22/influencer-marketing-agency" target="_blank" rel="noopener noreferrer">Code</a></p>
+              </div>
+            </article>
+            <article class="card">
+              <img src="assets/maextro.webp" alt="" loading="lazy" />
+              <div>
+                <h3>Maextro S800 configurator</h3>
+                <p>A Flutter showroom where buyers in Alexandria compare variants and finishes and see an estimated import cost before requesting a quote.</p>
+                <p class="btns">
+                  <a href="https://maextro-s800-megatrustcompany.asserjobsearch.workers.dev/" target="_blank" rel="noopener noreferrer">Live demo</a>
+                  <a href="https://github.com/Asser22/maextro-s800-megatrust" target="_blank" rel="noopener noreferrer">Code</a>
+                </p>
+              </div>
+            </article>
+            <article class="card">
+              <img src="assets/project-previews/shop.webp" alt="" loading="lazy" />
+              <div>
+                <h3>Mohanad household supplies catalog</h3>
+                <p>An Arabic catalog of tissues, diapers, paper cups and cleaning products with retail and wholesale prices. Customers build one order and send it on WhatsApp.</p>
+                <p class="btns">
+                  <a href="https://asser22.github.io/MohanadForPaper-Plastic/" target="_blank" rel="noopener noreferrer">Live site</a>
+                  <a href="https://github.com/Asser22/MohanadForPaper-Plastic" target="_blank" rel="noopener noreferrer">Code</a>
+                </p>
+              </div>
+            </article>
+          </div>
+          <p class="more"><a href="https://github.com/Asser22/project-atlas" target="_blank" rel="noopener noreferrer">All repositories ↗</a></p>
+        </section>
+
+        <section id="room">
+          <h2>The Room</h2>
+          <div class="room">
+            <a class="room-shot" href="https://the-spatial-resume.vercel.app/" target="_blank" rel="noopener noreferrer">
+              <img src="assets/room.webp" alt="Inside the 3D room" loading="lazy" />
+            </a>
             <div>
-              <a
-                href="https://www.linkedin.com/in/asser-moustafa/"
-                rel="noopener noreferrer"
-                target="_blank"
-                >LinkedIn ↗</a
-              ><a
-                href="https://github.com/Asser22"
-                rel="noopener noreferrer"
-                target="_blank"
-                >GitHub ↗</a
-              ><a
-                href="assets/Asser-Moustafa-Resume.pdf"
-                rel="noopener noreferrer"
-                target="_blank"
-                >Résumé ↗</a
-              ><a href="#top">Back to top ↑</a>
+              <p>
+                My work as a 3D office you can walk through in the browser or a VR headset. Open a paper on the
+                corkboard, pull a book off the shelf, or press <b>Play Four Minutes</b> and fix the real incident
+                from my Collins Aerospace internship before the door opens.
+              </p>
+              <p class="btns"><a class="primary" href="https://the-spatial-resume.vercel.app/" target="_blank" rel="noopener noreferrer">Enter the room ↗</a></p>
             </div>
           </div>
-        </div>
-      </footer>
-    </main>
+
+          <figure class="experiment" aria-labelledby="plot-title">
+            <div class="canvas-wrap">
+              <img class="plot-fallback" src="assets/landscape.png" alt="A wireframe loss surface with a descending orange path." />
+              <canvas id="landscape" hidden role="img" aria-label="A three-dimensional loss surface with an orange gradient descent trajectory"></canvas>
+            </div>
+            <figcaption>
+              <div class="figure-title">
+                <h3 id="plot-title">Gradient descent, live</h3>
+                <button class="replay" id="run" type="button" hidden><span aria-hidden="true">↻</span> Run descent</button>
+              </div>
+              <div class="lab-controls" hidden>
+                <label for="start">Start x</label>
+                <input id="start" type="range" min="-1.8" max="1.8" step=".05" value="-1.4" />
+                <output id="start-value" for="start">−1.40</output>
+              </div>
+              <output class="sr" id="plot-status" aria-live="polite"></output>
+              <p class="plot-help">Move the starting point, then run the optimizer to see where the slope takes it.</p>
+            </figcaption>
+          </figure>
+        </section>
+
+        <footer>
+          <p>© 2026 Asser Moustafa · Last updated December 2026</p>
+        </footer>
+      </main>
+    </div>
   </body>
 </html>
