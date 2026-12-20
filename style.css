@@ -34,6 +34,10 @@ img { max-width: 100%; display: block; }
 .brand { font: 1.35rem var(--serif); color: var(--ink); text-decoration: none; }
 .topbar nav { display: flex; flex-wrap: wrap; gap: 0.2rem 1.3rem; }
 .topbar nav a { font: 0.78rem var(--mono); letter-spacing: 0.08em; text-transform: uppercase; color: var(--muted); text-decoration: none; padding: 0.2rem 0; border-bottom: 2px solid transparent; }
+.room-cta { flex: none; font: 600 0.8rem var(--mono); letter-spacing: 0.06em; text-transform: uppercase; text-decoration: none; color: #fff; background: var(--accent); padding: 0.55rem 1rem; border-radius: 999px; box-shadow: 0 4px 14px rgba(171, 62, 33, 0.35); animation: ctaPulse 2.8s ease-in-out infinite; }
+.room-cta:hover { color: #fff; background: var(--pine); }
+@keyframes ctaPulse { 0%, 100% { box-shadow: 0 4px 14px rgba(171, 62, 33, 0.3); } 50% { box-shadow: 0 4px 24px rgba(171, 62, 33, 0.6); } }
+.topbar-inner nav { margin-left: auto; }
 .topbar nav a:hover, .topbar nav a[aria-current] { color: var(--ink); border-bottom-color: var(--accent); }
 
 /* two columns: profile card and content */
@@ -113,7 +117,8 @@ footer { color: var(--muted); font: 0.8rem var(--mono); }
   .profile { position: static; text-align: center; }
   .photo { margin: 0 auto; width: 150px; height: 150px; }
   .links { grid-template-columns: repeat(3, auto); justify-content: center; gap: 0.4rem 1rem; }
-  .topbar-inner { flex-direction: column; align-items: flex-start; gap: 0.4rem; }
+  .topbar-inner { flex-wrap: wrap; gap: 0.5rem; }
+  .topbar nav { order: 3; width: 100%; margin-left: 0; }
   .topbar nav { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; padding-bottom: 0.2rem; }
   .topbar nav a { white-space: nowrap; }
   .cards, .room { grid-template-columns: 1fr; }
@@ -124,4 +129,4 @@ footer { color: var(--muted); font: 0.8rem var(--mono); }
   .links { grid-template-columns: repeat(2, auto); }
   .exp-head time { margin-left: 0; width: 100%; }
 }
-@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .room-cta { animation: none; } }
