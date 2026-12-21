@@ -101,6 +101,8 @@ section h2 { font: 400 2rem/1.1 var(--serif); margin: 0 0 1.1rem; }
 .experiment { margin: 0; background: var(--card); border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
 .canvas-wrap { background: #12241f; }
 .canvas-wrap canvas, .canvas-wrap img { width: 100%; aspect-ratio: 16 / 9; display: block; }
+.canvas-wrap [hidden] { display: none; }
+.other { margin: 1rem 0 0; font-size: 0.95rem; color: var(--muted); }
 .experiment figcaption { padding: 0.9rem 1.1rem 1.1rem; }
 .figure-title { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
 .figure-title h3 { margin: 0; font-size: 1.05rem; }
@@ -119,7 +121,7 @@ footer { color: var(--muted); font: 0.8rem var(--mono); }
   .links { grid-template-columns: repeat(3, auto); justify-content: center; gap: 0.4rem 1rem; }
   .topbar-inner { flex-wrap: wrap; gap: 0.5rem; }
   .topbar nav { order: 3; width: 100%; margin-left: 0; }
-  .topbar nav { flex-wrap: nowrap; overflow-x: auto; max-width: 100%; padding-bottom: 0.2rem; }
+  .topbar nav { flex-wrap: wrap; gap: 0.2rem 1rem; }
   .topbar nav a { white-space: nowrap; }
   .cards, .room { grid-template-columns: 1fr; }
 }
