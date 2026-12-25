@@ -1,0 +1,52 @@
+<!DOCTYPE html><html lang="en"><head>
+<meta name="robots" content="noindex"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Reading the answers: Asser Moustafa for OpenSesame</title>
+<style>
+@page{size:13.333in 7.5in;margin:0}
+*{box-sizing:border-box;margin:0}
+body{font-family:"Avenir Next","Segoe UI",system-ui,sans-serif;color:#1d2433;background:#e9e4da;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+section{width:13.333in;height:7.5in;padding:.8in .95in;background:#fbf8f2;position:relative;page-break-after:always;overflow:hidden;display:flex;flex-direction:column;justify-content:center}
+section:last-of-type{page-break-after:auto}
+@media screen{section{margin:24px auto;box-shadow:0 2px 14px #0002}}
+@media screen and (max-width:1320px){section{width:auto;height:auto;margin:14px;padding:38px 26px}.two,.three,.five{grid-template-columns:1fr!important}h1{font-size:40px!important}h2{font-size:30px!important}.foot{position:static!important;margin-top:26px}}
+h1{font-size:66px;line-height:1.06;letter-spacing:-.02em;font-weight:700;max-width:10.6in}
+h2{font-size:42px;line-height:1.14;letter-spacing:-.015em;font-weight:700;margin-bottom:.36in;max-width:11in}
+p{font-size:22px;line-height:1.5;max-width:10.4in}p+p{margin-top:.18in}
+.dark{background:#17324d;color:#fbf8f2}.dark .foot{color:#a9bccd}
+.foot{position:absolute;left:.95in;bottom:.42in;font-size:14px;color:#6b7280}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:.5in}.three{display:grid;grid-template-columns:repeat(3,1fr);gap:.4in}
+.five{display:grid;grid-template-columns:repeat(5,1fr);gap:.25in;margin-top:.35in}
+.three h3,.two h3{font-size:23px;margin-bottom:.1in}.three p,.two p{font-size:19px}
+.three>div{border-top:4px solid #d8662c;padding-top:.2in}
+.num{font-size:42px;font-weight:700;color:#d8662c}.five small{display:block;font-size:16px;line-height:1.35;color:#4b5563}
+.bub{background:#fff;border:1px solid #ddd5c6;border-radius:16px;padding:.24in .28in;font-size:21px;line-height:1.45;margin-bottom:.16in}
+.bub.bad{background:#fde9df;border-color:#efb395}.lab{font-size:15px;color:#6b7280;margin-bottom:.07in}
+a{color:inherit}
+</style></head><body>
+<section class="dark"><h1>The scores looked fine. Then I read the answers.</h1><p style="margin-top:.4in;font-size:25px">What building an AI assistant taught me about helping people learn and work.</p><p style="font-size:20px;margin-top:.5in">Asser Moustafa, second-year PhD student in Computer Science<br>University of Colorado Colorado Springs</p><div class="foot">Creative project for the OpenSesame summer 2027 internships</div></section>
+
+<section><h2>What I built: an assistant that answers questions about a company's own work</h2>
+<p>The company has years of task records. My assistant takes a question in English, Egyptian Arabic or a mix of both, finds the right records, and answers with a citation for every statement.</p>
+<p>Two rules came first. Nobody sees a record they could not already open, and no company data leaves the building, so the language model runs locally.</p>
+<div class="five"><div><div class="num">0.83</div><small>of the right records found<br>(target 0.80)</small></div><div><div class="num">0.95</div><small>of statements backed by a record<br>(target 0.90)</small></div><div><div class="num">0.81</div><small>answers correct<br>(target 0.80)</small></div><div><div class="num">1.00</div><small>counts exactly right<br>(target 0.85)</small></div><div><div class="num">1.00</div><small>privacy tests passed<br>(target 1.00)</small></div></div>
+<div class="foot">165,838 task groups. Questions the system had never seen. Targets were set before any code was written. Full report: <a href="https://github.com/Asser22/team-knowledge-assistant">github.com/Asser22/team-knowledge-assistant</a></div></section>
+
+<section><h2>Three problems that no score caught</h2><div class="three">
+<div><h3>The wrong language</h3><p>40% of answers came back in the wrong language. It was always an Arabic question answered in English. The cause was a rule written in English. After the fix it was 7%.</p></div>
+<div><h3>The wrong count</h3><p>One question came back as 155. The true answer was 7,890. One instruction could be read two ways, so I rewrote it and added a check in code.</p></div>
+<div><h3>Honesty marked as failure</h3><p>Eight times the assistant correctly said it could not answer, and the test scored it as wrong. The assistant was right. The test needed fixing.</p></div></div>
+<div class="foot">I found all three the same way: by reading the output.</div></section>
+
+<section><h2>Why this makes me think of OpenSesame</h2><div class="two"><div>
+<div class="lab">What the user asked</div><div class="bub" dir="rtl" lang="ar">كام تاسك خلصت الشهر ده؟</div><div class="lab">What an early version might reply</div><div class="bub bad">You completed 12 tasks this month.</div><div class="lab">An illustration, not a real record. The question means "How many tasks did I finish this month?"</div></div>
+<div><p style="font-size:22px">The answer can be correct and still fail the person who asked.</p><p style="font-size:22px">Simon turns a company's documents into courses in more than 70 languages. The question I would bring is the one this project taught me: does the learner in each language get the same quality, and how would we know?</p><p style="font-size:22px">Arabic is my first language and I speak some Japanese, so I notice when software treats English as the default.</p></div></div></section>
+
+<section><h2>What I would bring</h2><div class="three">
+<div><h3>I build and I check</h3><p>Python, TypeScript, React and SQL. Targets first, then measurements, then reading what the numbers miss.</p></div>
+<div><h3>I teach</h3><p>As a Graduate Teaching Assistant I run labs and recitations in data structures for more than 80 students. Before that I was a math tutor and a computer science preceptor.</p></div>
+<div><h3>I study how AI agents behave</h3><p>My PhD is on the psychology of agentic AI. I am a co-author of a published survey of agentic AI systems (Neurocomputing, 2026).</p></div></div></section>
+
+<section class="dark"><h2>Where OpenSesame fits for me, and where I think this is going</h2>
+<p>I want a career building AI that people can rely on at work. OpenSesame would let me do that in the field I already care about as a teacher: helping people learn something they need.</p>
+<p>What excites me is training that starts from a company's own knowledge and answers in the learner's own language. What I want to protect is trust. A tool that says "I don't know" at the right moment teaches people better than one that always has an answer.</p>
+<p style="margin-top:.42in;font-size:20px">asserjobsearch@gmail.com<br><a href="https://asser22.github.io/Asser-Moustafa/">asser22.github.io/Asser-Moustafa</a></p></section>
+</body></html>
